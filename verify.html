@@ -11,6 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 <script data-goatcounter="https://irawolfson.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- seo -->
+  <link rel="canonical" href="https://irawolfson.com/verify.html">
+  <meta property="og:site_name" content="Ira Wolfson">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Verify Paper Timestamps - Ira Wolfson">
+  <meta property="og:description" content="How to verify the integrity and timestamp of hosted preprints.">
+  <meta property="og:url" content="https://irawolfson.com/verify.html">
+  <meta property="og:image" content="https://irawolfson.com/assets/images/ira_HeadShot_sea.jpg">
+  <meta name="twitter:card" content="summary">
 </head>
 <body>
   <div class="site-container">
@@ -68,7 +77,7 @@
 
         <h2>Third-party verification via Git</h2>
 
-        <p>This site is hosted on GitHub Pages. The full commit history is publicly available at <a href="https://github.com/irawolfson/irawolfson.github.io">github.com/irawolfson/irawolfson.github.io</a>.</p>
+        <p>This site is hosted on GitHub Pages. The full commit history is publicly available at <a href="https://github.com/beastraban/irawolfson.github.io">github.com/beastraban/irawolfson.github.io</a>.</p>
 
         <p>To verify when a specific paper was first committed:</p>
 <pre><code>git log --follow --diff-filter=A -- assets/Papers/filename.pdf</code></pre>
@@ -82,7 +91,7 @@
         <p>The <strong>proof chain</strong> works as follows: a commit contains both the PDF and the HTML page displaying its hash. GitHub records when that commit was pushed. Anyone can later download the PDF, recompute the hash, confirm it matches the page, and check GitHub's push history to verify the date. If the PDF, the hash, and the commit all appear together, the file is locked to that point in time.</p>
 
         <p>To inspect GitHub's server-side push events, use the <a href="https://docs.github.com/en/rest/activity/events">GitHub Events API</a>:</p>
-<pre><code>curl https://api.github.com/repos/irawolfson/irawolfson.github.io/events</code></pre>
+<pre><code>curl https://api.github.com/repos/beastraban/irawolfson.github.io/events</code></pre>
 
       </article>
     </main>

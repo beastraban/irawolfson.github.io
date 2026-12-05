@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://irawolfson.com/sitemap.xml

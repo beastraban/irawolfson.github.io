@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collaborate - Ira Wolfson</title>
+  <meta name="description" content="Send Ira Wolfson a collaboration message.">
+  <link rel="icon" href="assets/images/IRA-13_short.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .collab-form label { display: block; margin: 1rem 0 0.25rem; font-weight: 600; }
+    .collab-form input[type="text"], .collab-form input[type="email"], .collab-form textarea {
+      width: 100%; max-width: 36rem; padding: 0.5rem; font: inherit; box-sizing: border-box; }
+    .collab-form textarea { min-height: 10rem; }
+    .collab-form button { display: block; margin-top: 1.25rem; cursor: pointer; border: 0; }
+    .collab-form .hp { position: absolute; left: -9999px; }
+  </style>
+<script data-goatcounter="https://irawolfson.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- seo -->
+  <link rel="canonical" href="https://irawolfson.com/collaborate.html">
+  <meta property="og:site_name" content="Ira Wolfson">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Collaborate - Ira Wolfson">
+  <meta property="og:description" content="Send Ira Wolfson a collaboration message.">
+  <meta property="og:url" content="https://irawolfson.com/collaborate.html">
+  <meta property="og:image" content="https://irawolfson.com/assets/images/ira_HeadShot_sea.jpg">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="site-container">
+    <header class="site-header">
+      <nav class="site-nav">
+        <a href="index.html" class="site-title">Ira Wolfson</a>
+        <ul class="nav-links">
+          <li><a href="index.html">About</a></li>
+          <li class="nav-dropdown">
+            <a href="research.html">Research</a>
+            <ul class="dropdown-menu">
+              <li><a href="research-physics.html">Physics</a></li>
+              <li><a href="research-philosophy.html">Philosophy</a></li>
+              <li><a href="research-computation.html">Scientific Computation</a></li>
+              <li><a href="research-misc.html">Misc.</a></li>
+              <li><a href="pipeline.html">Pipeline</a></li>
+            </ul>
+          </li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="sunburst.html">SunBURST</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main class="main-content">
+      <article class="page-content">
+        <header class="page-header">
+          <h1>Want to collaborate?</h1>
+        </header>
+
+        <p>Tell me briefly who you are and what you have in mind. I read every message.</p>
+
+        <form id="collab-form" class="collab-form" action="https://formspree.io/f/xaejyewy" method="POST">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Collaboration enquiry (irawolfson.com)">
+          <button type="submit" class="btn">Send</button>
+        </form>
+
+        <p id="collab-status" role="status" aria-live="polite"></p>
+
+        <p>Prefer to write directly? <a href="mailto:irawolfsonprof@gmail.com">irawolfsonprof@gmail.com</a></p>
+
+      </article>
+    </main>
+    
+    <footer class="site-footer">
+      <p>&copy; 2026 Ira Wolfson</p>
+    </footer>
+  </div>
+<script>
+  (function () {
+    var form = document.getElementById('collab-form');
+    var status = document.getElementById('collab-status');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      status.textContent = 'Sending...';
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function (r) {
+          if (r.ok) { form.reset(); form.style.display = 'none'; status.textContent = 'Thank you. Your message was sent.'; }
+          else { status.textContent = 'Sorry, something went wrong. Please write to irawolfsonprof@gmail.com.'; btn.disabled = false; }
+        })
+        .catch(function () { status.textContent = 'Sorry, something went wrong. Please write to irawolfsonprof@gmail.com.'; btn.disabled = false; });
+    });
+  })();
+</script>
+</body>
+</html>
