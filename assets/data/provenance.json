@@ -27,8 +27,7 @@
      "date": "2025-10-01",
      "event": "Accepted at AI and Ethics (Springer)",
      "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-     "logged": "2026-04-26",
-     "doi": "TBD"
+     "logged": "2026-04-26"
     }
    ]
   },
@@ -103,16 +102,16 @@
      "logged": "2026-07-08"
     },
     {
-     "date": "2026-08",
-     "event": "Revision submitted to Scientific Reports",
-     "commit": "1c672459b753f7dd498d649756f67f6a2c56c5b5",
-     "logged": "2026-09-14"
-    },
-    {
      "date": "2026-08-05",
      "event": "Revision requested by Scientific Reports",
      "commit": "a2ed99df64264dd7e6988dcfd50a1af68bc33dfd",
      "logged": "2026-08-11"
+    },
+    {
+     "date": "2026-08",
+     "event": "Revision submitted to Scientific Reports",
+     "commit": "1c672459b753f7dd498d649756f67f6a2c56c5b5",
+     "logged": "2026-09-14"
     },
     {
      "date": "2026-10-07",
@@ -166,6 +165,42 @@
    ]
   },
   {
+   "id": "demarcation",
+   "title": "Updateability as demarcation",
+   "events": [
+    {
+     "date": "2025-12-29",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-05-17",
+     "event": "Submitted to Erkenntnis (Springer)",
+     "commit": "937bca59ebb04bcf1b2bb8db6d43f8a4658d2a85",
+     "logged": "2026-05-17"
+    },
+    {
+     "date": "2026-06-24",
+     "event": "Ontology check",
+     "commit": "f66688cbc2935a6fc3c10196d543b1ef0cf3202f",
+     "logged": "2026-06-24"
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Revision requested by Erkenntnis (Springer)",
+     "commit": "e4956bf4f00175b484b639e277de5fdc3dd8ca37",
+     "logged": "2026-09-14"
+    },
+    {
+     "date": "2026-09-23",
+     "event": "Revision submitted to Erkenntnis (Springer)",
+     "commit": "7cd1855d61feb34a5e6f457a4750a8b4ea6826b6",
+     "logged": "2026-09-23"
+    }
+   ]
+  },
+  {
    "id": "em-thermality",
    "title": "Temperature as a Lorentz four-vector",
    "events": [
@@ -210,42 +245,6 @@
      "event": "Venue pre-commitment recorded",
      "commit": "109e39443443a69b2dc923ca3e41b744a4add928",
      "logged": "2026-10-27"
-    }
-   ]
-  },
-  {
-   "id": "demarcation",
-   "title": "Updateability as demarcation",
-   "events": [
-    {
-     "date": "2025-12-29",
-     "event": "Idea recorded",
-     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-     "logged": "2026-04-26"
-    },
-    {
-     "date": "2026-05-17",
-     "event": "Submitted to Erkenntnis (Springer)",
-     "commit": "937bca59ebb04bcf1b2bb8db6d43f8a4658d2a85",
-     "logged": "2026-05-17"
-    },
-    {
-     "date": "2026-06-24",
-     "event": "Ontology check",
-     "commit": "f66688cbc2935a6fc3c10196d543b1ef0cf3202f",
-     "logged": "2026-06-24"
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Revision requested by Erkenntnis (Springer)",
-     "commit": "e4956bf4f00175b484b639e277de5fdc3dd8ca37",
-     "logged": "2026-09-14"
-    },
-    {
-     "date": "2026-09-23",
-     "event": "Revision submitted to Erkenntnis (Springer)",
-     "commit": "7cd1855d61feb34a5e6f457a4750a8b4ea6826b6",
-     "logged": "2026-09-23"
     }
    ]
   },
