@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Provenance - Ira Wolfson</title>
+  <meta name="description" content="A dated, hash-anchored record of how each paper came to be: idea, checks, submission and outcome.">
+  <link rel="icon" href="assets/images/IRA-13_short.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+<script data-goatcounter="https://irawolfson.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- seo -->
+  <link rel="canonical" href="https://irawolfson.com/provenance.html">
+  <meta property="og:site_name" content="Ira Wolfson">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research Provenance - Ira Wolfson">
+  <meta property="og:description" content="A dated, hash-anchored record of how each paper came to be: idea, checks, submission and outcome.">
+  <meta property="og:url" content="https://irawolfson.com/provenance.html">
+  <meta property="og:image" content="https://irawolfson.com/assets/images/ira_HeadShot_sea.jpg">
+  <meta name="twitter:card" content="summary">
+  <style>
+    .prov-paper { margin: var(--space-lg) 0; }
+    .prov-paper h3 { margin-bottom: var(--space-sm); }
+    .prov-table { width: 100%; border-collapse: collapse; font-family: var(--font-ui); font-size: 0.85rem; }
+    .prov-table th, .prov-table td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+    .prov-table th { color: var(--color-text-muted); font-weight: 600; }
+    .prov-table td.hash code { font-size: 0.8rem; }
+    .prov-table td.date, .prov-table td.logged { white-space: nowrap; }
+    .prov-note { color: var(--color-text-muted); font-family: var(--font-ui); font-size: 0.85rem; }
+    .prov-wrap { overflow-x: auto; }
+    @media (max-width: 40rem) { .prov-table td.logged, .prov-table th.logged { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="site-container">
+    <header class="site-header">
+      <nav class="site-nav">
+        <a href="index.html" class="site-title">Ira Wolfson</a>
+        <ul class="nav-links">
+          <li><a href="index.html">About</a></li>
+          <li class="nav-dropdown">
+            <a href="research.html">Research</a>
+            <ul class="dropdown-menu">
+              <li><a href="research-physics.html">Physics</a></li>
+              <li><a href="research-philosophy.html">Philosophy</a></li>
+              <li><a href="research-computation.html">Scientific Computation</a></li>
+              <li><a href="research-misc.html">Misc.</a></li>
+              <li><a href="pipeline.html">Pipeline</a></li>
+            </ul>
+          </li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="sunburst.html">SunBURST</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main class="main-content">
+      <article class="page-content">
+        <header class="page-header">
+          <h1>Research Provenance</h1>
+        </header>
+
+        <p>Every stage of my research is logged as a git commit in a private repository: the day an idea was first written down, the checks it went through before submission, where it was sent, and what came back. Each commit carries a cryptographic hash and a timestamp, and each hash depends on every commit before it, so the record cannot be quietly rewritten after the fact.</p>
+
+        <p>This page is the public side of that record. It lists dates, the kind of event, and the commit hash. It does not show the content of any record. If you need to see one, <a href="contact.html">ask me</a> and I will show you the record together with its hash, so you can check that they match.</p>
+
+        <h2>How to read it</h2>
+
+        <p><strong>Date</strong> is when the event happened, as recorded. <strong>Logged</strong> is when the record was committed. The repository was created on 25 April 2026, and everything before that was backfilled from my own files on that day; for those entries the commit proves only the logged date, not the earlier one.</p>
+
+        <p>The repository itself is private, so its hashes are not something you can look up. What anchors them is this page: it and its data file are committed to this site's public repository, and GitHub's push record fixes the date by which each hash was published. <a href="verify.html">How to check a commit date</a>.</p>
+
+        <p>The checks listed are my own pre-submission steps: an <em>ontology check</em> asks whether the question is well posed before I try to answer it, an <em>adversarial review</em> tries to break the paper before a referee does, a <em>reference check</em> verifies every citation against its source, and a <em>venue pre-commitment</em> records a falsifiable prediction about the journal's response before I submit.</p>
+
+        <p class="prov-note">Earlier submissions that ended in rejection are not listed. Neither is work done under contract or still under patent review.</p>
+
+        <div id="prov-root"><p class="prov-note">Loading the record&hellip;</p></div>
+        <noscript><p>This page needs JavaScript to display the record. The raw data is at <a href="assets/data/provenance.json">assets/data/provenance.json</a>.</p></noscript>
+      </article>
+    </main>
+
+  <script>
+  (function () {
+    var root = document.getElementById('prov-root');
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+    function table(events) {
+      var rows = events.map(function (e) {
+        var ev = esc(e.event) + (e.doi ? ' &middot; <a href="https://doi.org/' + esc(e.doi) + '">' + esc(e.doi) + '</a>' : '');
+        return '<tr><td class="date">' + esc(e.date || '') + '</td><td>' + ev + '</td>' +
+               '<td class="hash"><code title="' + esc(e.commit) + '">' + esc((e.commit || '').slice(0, 10)) + '</code></td>' +
+               '<td class="logged">' + esc(e.logged || '') + '</td></tr>';
+      }).join('');
+      return '<div class="prov-wrap"><table class="prov-table"><thead><tr><th>Date</th><th>Event</th><th>Commit</th><th class="logged">Logged</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+    fetch('assets/data/provenance.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        var html = '<h2>Papers</h2>';
+        d.papers.forEach(function (p) {
+          html += '<section class="prov-paper"><h3>' + esc(p.title) + '</h3>' + table(p.events) + '</section>';
+        });
+        if (d.unannounced && d.unannounced.length) {
+          html += '<h2>Ideas not yet public</h2><p>These ideas are recorded with a date and a hash but no topic. When one becomes a paper, its entry moves to the list above, and the hash shows how long ago it was first written down.</p>' + table(d.unannounced);
+        }
+        html += '<p class="prov-note">Generated ' + esc(d.generated) + '.</p>';
+        root.innerHTML = html;
+      })
+      .catch(function () { root.innerHTML = '<p class="prov-note">The record could not be loaded. The raw data is at <a href="assets/data/provenance.json">assets/data/provenance.json</a>.</p>'; });
+  })();
+  </script>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Ira Wolfson</p>
+    </footer>
+  </div>
+</body>
+</html>
