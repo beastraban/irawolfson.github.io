@@ -2,6 +2,36 @@
  "generated": "2026-12-06",
  "papers": [
   {
+   "id": "sunburst",
+   "title": "SunBURST",
+   "events": [
+    {
+     "date": "2022-06-19",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2025-10-24",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-02-17",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Submitted to Statistics and Computing (Springer)",
+     "commit": "6be8947b328a96d551332c5d80de3f81dd07336b",
+     "logged": "2026-07-06"
+    }
+   ]
+  },
+  {
    "id": "ai-ethics-talmudic",
    "title": "Informed consent for AI consciousness research: a Talmudic framework",
    "events": [
@@ -32,26 +62,38 @@
    ]
   },
   {
-   "id": "sunburst",
-   "title": "SunBURST",
+   "id": "knowledge-morality",
+   "title": "Knowledge and morality",
    "events": [
     {
-     "date": "2025-10-24",
+     "date": "2025-10-07",
      "event": "Idea recorded",
      "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
      "logged": "2026-04-26"
     },
     {
-     "date": "2026-02-17",
+     "date": "2026-06-26",
+     "event": "Venue pre-commitment recorded",
+     "commit": "1dc5cbf87b5cf09768f4b15256a2be127e2aa597",
+     "logged": "2026-06-26"
+    }
+   ]
+  },
+  {
+   "id": "abortion-ethics",
+   "title": "Abortion ethics: a Bayesian framework for graduated moral status",
+   "events": [
+    {
+     "date": "2025-10-15",
      "event": "Idea recorded",
      "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
      "logged": "2026-04-26"
     },
     {
-     "date": "2026-07-03",
-     "event": "Submitted to Statistics and Computing (Springer)",
-     "commit": "6be8947b328a96d551332c5d80de3f81dd07336b",
-     "logged": "2026-07-06"
+     "date": "2025-10-29",
+     "event": "Adversarial pre-submission review",
+     "commit": "ce982f8e1bcf47525e1a12875b857e830738eb73",
+     "logged": "2026-08-18"
     }
    ]
   },
@@ -201,6 +243,30 @@
    ]
   },
   {
+   "id": "grue-temporal-invariance",
+   "title": "The physical fork of grue",
+   "events": [
+    {
+     "date": "2025-12-29",
+     "event": "Idea recorded",
+     "commit": "2abbf9ff3c003f0fdbaa800a2863dcfb0c47ed15",
+     "logged": "2026-06-24"
+    },
+    {
+     "date": "2026-06-24",
+     "event": "Ontology check",
+     "commit": "2abbf9ff3c003f0fdbaa800a2863dcfb0c47ed15",
+     "logged": "2026-06-24"
+    },
+    {
+     "date": "2026-06-26",
+     "event": "Adversarial pre-submission review",
+     "commit": "1b8721b3a0c849e88b609dafd7de0482f173761d",
+     "logged": "2026-06-26"
+    }
+   ]
+  },
+  {
    "id": "em-thermality",
    "title": "Temperature as a Lorentz four-vector",
    "events": [
@@ -281,6 +347,108 @@
      "event": "Accepted at Classical and Quantum Gravity",
      "commit": "14c572af61b5b2d26c441babef68a89bd207c15f",
      "logged": "2026-06-17"
+    }
+   ]
+  },
+  {
+   "id": "horizon-thermality",
+   "title": "Horizon thermality from the inaffinity eigenvalue equation",
+   "events": [
+    {
+     "date": "2026-02-22",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-03-16",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-07-20",
+     "event": "Venue pre-commitment recorded",
+     "commit": "f82c4467bcf55310bb411779a7e05fe4d8ada6a2",
+     "logged": "2026-07-20"
+    },
+    {
+     "date": "2026-08-03",
+     "event": "Venue pre-commitment recorded",
+     "commit": "df9faad7efeba9e5a17f4995900a4cceffb676a4",
+     "logged": "2026-08-03"
+    },
+    {
+     "date": "2026-09-03",
+     "event": "Adversarial pre-submission review",
+     "commit": "d706375bdc6a127c58a4b7c2bbd58036ea91c594",
+     "logged": "2026-09-03"
+    },
+    {
+     "date": "2026-09-08",
+     "event": "Ontology check",
+     "commit": "99634b093477795e53a3b9e7691fd182f99be7d3",
+     "logged": "2026-09-08"
+    }
+   ]
+  },
+  {
+   "id": "reality-wins",
+   "title": "Reality Wins: the implicit Turing test and the architecture of grounded intelligence",
+   "events": [
+    {
+     "date": "2026-03-24",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-05-20",
+     "event": "Adversarial pre-submission review",
+     "commit": "ce93771ab2565e0208a4b744c22aa83cd2df2bd6",
+     "logged": "2026-05-20"
+    }
+   ]
+  },
+  {
+   "id": "boltzmann-brain-death",
+   "title": "Boltzmann brain-death",
+   "events": [
+    {
+     "date": "2026-04-23",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-06-01",
+     "event": "Adversarial pre-submission review",
+     "commit": "ce91c2beaea244cccd39a794d8f3f94378beed8b",
+     "logged": "2026-06-01"
+    },
+    {
+     "date": "2026-08-16",
+     "event": "Adversarial pre-submission review",
+     "commit": "152acb81dbb3f11f401426a4c79afa0a021eb129",
+     "logged": "2026-08-16"
+    },
+    {
+     "date": "2026-08-16",
+     "event": "Reference check",
+     "commit": "1302bb95876b3aa62a10effc9fba933d552311ec",
+     "logged": "2026-08-16"
+    },
+    {
+     "date": "2026-09-24",
+     "event": "Venue pre-commitment recorded",
+     "commit": "65a792775d8dd9252bc43c9c8baf19c43be4deea",
+     "logged": "2026-10-02"
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Venue pre-commitment recorded",
+     "commit": "6a7f55e311e238687e16ee4a605bbebab0e01728",
+     "logged": "2026-10-24"
     }
    ]
   },
@@ -397,23 +565,11 @@
      "commit": "7cd1855d61feb34a5e6f457a4750a8b4ea6826b6",
      "logged": "2026-09-23",
      "doi": "10.1209/0295-5075/aea930"
-    },
-    {
-     "date": "2026-09-26",
-     "event": "Posted to arXiv",
-     "commit": "971a9f6c986d797c73795d4c602b407b5b048e88",
-     "logged": "2026-09-26"
     }
    ]
   }
  ],
  "unannounced": [
-  {
-   "date": "2022-06-19",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
   {
    "date": "2023-01-08",
    "event": "Idea recorded (topic not yet public)",
@@ -445,24 +601,6 @@
    "logged": "2026-05-06"
   },
   {
-   "date": "2025-10-07",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
-  {
-   "date": "2025-10-15",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
-  {
-   "date": "2025-10-24",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
-  {
    "date": "2025-12-23",
    "event": "Idea recorded (topic not yet public)",
    "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
@@ -475,33 +613,9 @@
    "logged": "2026-04-26"
   },
   {
-   "date": "2025-12-29",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "2abbf9ff3c003f0fdbaa800a2863dcfb0c47ed15",
-   "logged": "2026-06-24"
-  },
-  {
    "date": "2026-02-17",
    "event": "Idea recorded (topic not yet public)",
    "commit": "646199406f462402769d770c35a84b1d4bfc34b8",
-   "logged": "2026-04-26"
-  },
-  {
-   "date": "2026-02-22",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
-  {
-   "date": "2026-03-16",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
-  {
-   "date": "2026-03-24",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
    "logged": "2026-04-26"
   },
   {
@@ -512,12 +626,6 @@
   },
   {
    "date": "2026-04-20",
-   "event": "Idea recorded (topic not yet public)",
-   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
-   "logged": "2026-04-26"
-  },
-  {
-   "date": "2026-04-23",
    "event": "Idea recorded (topic not yet public)",
    "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
    "logged": "2026-04-26"
