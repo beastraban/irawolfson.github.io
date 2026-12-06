@@ -1,0 +1,539 @@
+{
+ "generated": "2026-12-06",
+ "papers": [
+  {
+   "id": "ai-ethics-talmudic",
+   "title": "Informed consent for AI consciousness research: a Talmudic framework",
+   "events": [
+    {
+     "date": "2023-01-12",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2023-06-29",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2025-09-28",
+     "event": "Submitted to AI and Ethics (Springer)",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2025-10-01",
+     "event": "Accepted at AI and Ethics (Springer)",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26",
+     "doi": "TBD"
+    }
+   ]
+  },
+  {
+   "id": "sunburst",
+   "title": "SunBURST",
+   "events": [
+    {
+     "date": "2025-10-24",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-02-17",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Submitted to Statistics and Computing (Springer)",
+     "commit": "6be8947b328a96d551332c5d80de3f81dd07336b",
+     "logged": "2026-07-06"
+    }
+   ]
+  },
+  {
+   "id": "quantum-inaccessibility",
+   "title": "Operational inaccessibility and the arrow of time in chaotic quantum systems",
+   "events": [
+    {
+     "date": "2025-11-05",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-04-11",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-05-11",
+     "event": "Idea recorded",
+     "commit": "2483a7cfb7ba084ad3e4b2f8c994006ec4e3c1c2",
+     "logged": "2026-05-11"
+    },
+    {
+     "date": "2026-05-26",
+     "event": "Adversarial pre-submission review",
+     "commit": "f149b8d4381a6d00dfddb6cdb87a6fd09562964b",
+     "logged": "2026-05-26"
+    },
+    {
+     "date": "2026-07-01",
+     "event": "Venue pre-commitment recorded",
+     "commit": "906534ddea5c63066143e19dd8fd3f05d0b69de0",
+     "logged": "2026-07-02"
+    },
+    {
+     "date": "2026-07-06",
+     "event": "Venue pre-commitment recorded",
+     "commit": "6be8947b328a96d551332c5d80de3f81dd07336b",
+     "logged": "2026-07-06"
+    },
+    {
+     "date": "2026-07-06",
+     "event": "Reference check",
+     "commit": "dec53373721f224d4f8f4fd0ecdfbdee368e1e10",
+     "logged": "2026-07-08"
+    },
+    {
+     "date": "2026-08",
+     "event": "Revision submitted to Scientific Reports",
+     "commit": "1c672459b753f7dd498d649756f67f6a2c56c5b5",
+     "logged": "2026-09-14"
+    },
+    {
+     "date": "2026-08-05",
+     "event": "Revision requested by Scientific Reports",
+     "commit": "a2ed99df64264dd7e6988dcfd50a1af68bc33dfd",
+     "logged": "2026-08-11"
+    },
+    {
+     "date": "2026-10-07",
+     "event": "Revision requested by Scientific Reports",
+     "commit": "284dd20dc24863986e9fe014d785d840f6d13301",
+     "logged": "2026-10-07"
+    },
+    {
+     "date": "2026-10-07",
+     "event": "Revision submitted to Scientific Reports",
+     "commit": "284dd20dc24863986e9fe014d785d840f6d13301",
+     "logged": "2026-10-07"
+    },
+    {
+     "date": "2026-11-12",
+     "event": "Accepted at Scientific Reports",
+     "commit": "118479fce1fa201501150b25a23f7bf9b3030e9a",
+     "logged": "2026-11-12",
+     "doi": "10.1038/s41598-026-80864-9"
+    }
+   ]
+  },
+  {
+   "id": "rational-polarization",
+   "title": "Polarization without bias",
+   "events": [
+    {
+     "date": "2025-11-26",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-07-28",
+     "event": "Adversarial pre-submission review",
+     "commit": "777008aef6e6552e896b8c38587454381f8d0c69",
+     "logged": "2026-07-28"
+    },
+    {
+     "date": "2026-08-27",
+     "event": "Ontology check",
+     "commit": "4d0684dba0ee06988c34d872a1c528fad4a13443",
+     "logged": "2026-08-30"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Submitted to Synthese",
+     "commit": "31eba5963d7f5ff1f275225688fff7c3d15b1e6c",
+     "logged": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "em-thermality",
+   "title": "Temperature as a Lorentz four-vector",
+   "events": [
+    {
+     "date": "2025-12",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-02-04",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-02-17",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-02-18",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-08-17",
+     "event": "Reference check",
+     "commit": "0bbafca7a8f2f44bf620940769cf47ba979cc9ef",
+     "logged": "2026-08-18"
+    },
+    {
+     "date": "2026-10-27",
+     "event": "Submitted to Scientific Reports",
+     "commit": "109e39443443a69b2dc923ca3e41b744a4add928",
+     "logged": "2026-10-27"
+    },
+    {
+     "date": "2026-10-27",
+     "event": "Venue pre-commitment recorded",
+     "commit": "109e39443443a69b2dc923ca3e41b744a4add928",
+     "logged": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "id": "demarcation",
+   "title": "Updateability as demarcation",
+   "events": [
+    {
+     "date": "2025-12-29",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-05-17",
+     "event": "Submitted to Erkenntnis (Springer)",
+     "commit": "937bca59ebb04bcf1b2bb8db6d43f8a4658d2a85",
+     "logged": "2026-05-17"
+    },
+    {
+     "date": "2026-06-24",
+     "event": "Ontology check",
+     "commit": "f66688cbc2935a6fc3c10196d543b1ef0cf3202f",
+     "logged": "2026-06-24"
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Revision requested by Erkenntnis (Springer)",
+     "commit": "e4956bf4f00175b484b639e277de5fdc3dd8ca37",
+     "logged": "2026-09-14"
+    },
+    {
+     "date": "2026-09-23",
+     "event": "Revision submitted to Erkenntnis (Springer)",
+     "commit": "7cd1855d61feb34a5e6f457a4750a8b4ea6826b6",
+     "logged": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "id": "bh-entropy",
+   "title": "On a geometric interpretation of the 1/4 factor in black hole entropy",
+   "events": [
+    {
+     "date": "2026-02-17",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-02-26",
+     "event": "Idea recorded",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-04-09",
+     "event": "Submitted to Classical and Quantum Gravity",
+     "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+     "logged": "2026-04-26"
+    },
+    {
+     "date": "2026-06-07",
+     "event": "Idea recorded",
+     "commit": "6f0ffac95edce1b86bbb4c661903aae68503ee0a",
+     "logged": "2026-06-07"
+    },
+    {
+     "date": "2026-06-17",
+     "event": "Accepted at Classical and Quantum Gravity",
+     "commit": "14c572af61b5b2d26c441babef68a89bd207c15f",
+     "logged": "2026-06-17"
+    }
+   ]
+  },
+  {
+   "id": "chisao",
+   "title": "ChiSao: a fully GPU-resident optimizer for multimodal black-box functions",
+   "events": [
+    {
+     "date": "2026-04-29",
+     "event": "Idea recorded",
+     "commit": "b5e02c3bdba0e1d450ee85ee9b5681b04c0c740f",
+     "logged": "2026-04-29"
+    },
+    {
+     "date": "2026-06-23",
+     "event": "Posted to arXiv",
+     "commit": "a9157b281cec61339560a41f28e4f3a231f72e56",
+     "logged": "2026-06-28"
+    },
+    {
+     "date": "2026-06-28",
+     "event": "Submitted to Swarm and Evolutionary Computation",
+     "commit": "a9157b281cec61339560a41f28e4f3a231f72e56",
+     "logged": "2026-06-28"
+    },
+    {
+     "date": "2026-06-28",
+     "event": "Venue pre-commitment recorded",
+     "commit": "a9157b281cec61339560a41f28e4f3a231f72e56",
+     "logged": "2026-06-28"
+    },
+    {
+     "date": "2026-07-14",
+     "event": "Revision requested by Swarm and Evolutionary Computation",
+     "commit": "0deecd9057b4513f08d73b07f405b0b823e0d6f9",
+     "logged": "2026-07-14"
+    },
+    {
+     "date": "2026-08-23",
+     "event": "Adversarial pre-submission review",
+     "commit": "bd4ca96855d5dbde40e2c8a05a2d1b34a14e2509",
+     "logged": "2026-08-23"
+    },
+    {
+     "date": "2026-08-23",
+     "event": "Revision submitted to Swarm and Evolutionary Computation",
+     "commit": "bd4ca96855d5dbde40e2c8a05a2d1b34a14e2509",
+     "logged": "2026-08-23"
+    },
+    {
+     "date": "2026-09-15",
+     "event": "Accepted at Swarm and Evolutionary Computation",
+     "commit": "138fcee2507210ebbad3f3ec0ad2323f62d9e9fd",
+     "logged": "2026-09-15",
+     "doi": "10.1016/j.swevo.2026.102574"
+    }
+   ]
+  },
+  {
+   "id": "knowledge-without-certainty",
+   "title": "Knowledge without certainty",
+   "events": [
+    {
+     "date": "2026-07-13",
+     "event": "Adversarial pre-submission review",
+     "commit": "3ee9e216f2ffe07d439ff4aab6fe2e3aa889d867",
+     "logged": "2026-07-13"
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Venue pre-commitment recorded",
+     "commit": "6a7f55e311e238687e16ee4a605bbebab0e01728",
+     "logged": "2026-10-24"
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Submitted to Acta Analytica (Springer)",
+     "commit": "7cab80733cdc52368dc8c557d526b4e44f53da36",
+     "logged": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "davidson-wolfson",
+   "title": "One nat per cell",
+   "events": [
+    {
+     "date": "2026-08-03",
+     "event": "Revision requested by EPL (Europhysics Letters)",
+     "commit": "14c9a2d85a0002442655d8b61b8fc60a8f49d4cb",
+     "logged": "2026-08-03"
+    },
+    {
+     "date": "2026-08-04",
+     "event": "Revision submitted to EPL (Europhysics Letters)",
+     "commit": "e1c3373cded4342a913c0cc02759a7e79def0f02",
+     "logged": "2026-08-04"
+    },
+    {
+     "date": "2026-08-31",
+     "event": "Revision requested by EPL (Europhysics Letters)",
+     "commit": "2ed206c9b74e6ea5e655809b6f674db2812c8be9",
+     "logged": "2026-08-31"
+    },
+    {
+     "date": "2026-09-02",
+     "event": "Provisionally accepted at EPL (Europhysics Letters)",
+     "commit": "e4956bf4f00175b484b639e277de5fdc3dd8ca37",
+     "logged": "2026-09-14"
+    },
+    {
+     "date": "2026-09-18",
+     "event": "Accepted at EPL (Europhysics Letters)",
+     "commit": "7cd1855d61feb34a5e6f457a4750a8b4ea6826b6",
+     "logged": "2026-09-23",
+     "doi": "10.1209/0295-5075/aea930"
+    },
+    {
+     "date": "2026-09-26",
+     "event": "Posted to arXiv",
+     "commit": "971a9f6c986d797c73795d4c602b407b5b048e88",
+     "logged": "2026-09-26"
+    }
+   ]
+  }
+ ],
+ "unannounced": [
+  {
+   "date": "2022-06-19",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2023-01-08",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2023-03-09",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "646199406f462402769d770c35a84b1d4bfc34b8",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2023-03-12",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2024-05-15",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2025-07-30",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "2e40b3bbed8e952a39ba6855e1167c86f3701736",
+   "logged": "2026-05-06"
+  },
+  {
+   "date": "2025-10-07",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2025-10-15",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2025-10-24",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2025-12-23",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2025-12-29",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "646199406f462402769d770c35a84b1d4bfc34b8",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2025-12-29",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "2abbf9ff3c003f0fdbaa800a2863dcfb0c47ed15",
+   "logged": "2026-06-24"
+  },
+  {
+   "date": "2026-02-17",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "646199406f462402769d770c35a84b1d4bfc34b8",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-02-22",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-03-16",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-03-24",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-04-14",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-04-20",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-04-23",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "95aa80699da0abdb543f2c8ed126c5d238456d4b",
+   "logged": "2026-04-26"
+  },
+  {
+   "date": "2026-04-29",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "b5e02c3bdba0e1d450ee85ee9b5681b04c0c740f",
+   "logged": "2026-04-29"
+  },
+  {
+   "date": "2026-08-14",
+   "event": "Idea recorded (topic not yet public)",
+   "commit": "980252b5037722633cce4b4f44e4d1222e71c72c",
+   "logged": "2026-08-14"
+  }
+ ]
+}
